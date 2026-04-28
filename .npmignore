@@ -1,0 +1,10 @@
+node_modules/
+nodes/
+*.ts
+!*.d.ts
+tsconfig.json
+gulpfile.js
+.eslintrc*
+.prettierrc*
+.github/
+.vscode/

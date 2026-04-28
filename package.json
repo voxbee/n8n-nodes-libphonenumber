@@ -1,0 +1,58 @@
+{
+  "name": "@voxbee/n8n-nodes-libphonenumber",
+  "version": "0.1.1",
+  "description": "n8n community node for parsing, formatting, and validating phone numbers using libphonenumber-js (Google libphonenumber port).",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "phone",
+    "phonenumber",
+    "libphonenumber",
+    "e164",
+    "validation"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/voxbee/n8n-nodes-libphonenumber",
+  "author": {
+    "name": "Ciprian Arsenie",
+    "email": "office@voxbee.ro"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voxbee/n8n-nodes-libphonenumber.git"
+  },
+  "bugs": {
+    "url": "https://github.com/voxbee/n8n-nodes-libphonenumber/issues"
+  },
+  "engines": {
+    "node": ">=20.15"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && gulp build:icons",
+    "dev": "tsc --watch",
+    "lint": "eslint nodes",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "dist/nodes/LibPhoneNumber/LibPhoneNumber.node.js"
+    ]
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "gulp": "^4.0.2",
+    "n8n-workflow": "*",
+    "typescript": "^5.4.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
